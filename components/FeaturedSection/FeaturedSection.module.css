@@ -1,0 +1,285 @@
+.section {
+  position: relative;
+  padding: 28px 0 18px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+}
+
+.videoCard,
+.loreCard {
+  position: relative;
+  overflow: hidden;
+  min-height: 246px;
+  border: 2px solid rgba(255, 186, 211, 0.96);
+  border-radius: 18px;
+  background:
+    linear-gradient(135deg, rgba(255, 252, 241, 0.95), rgba(255, 241, 247, 0.88)),
+    radial-gradient(circle at 90% 18%, rgba(255, 255, 255, 0.92), transparent 32%);
+  box-shadow:
+    0 12px 24px rgba(232, 79, 156, 0.1),
+    inset 0 0 0 2px rgba(255, 255, 255, 0.62);
+}
+
+.videoCard::before,
+.loreCard::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border: 1px dashed rgba(255, 169, 202, 0.5);
+  border-radius: 12px;
+  pointer-events: none;
+}
+
+.cardTitle {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--color-pink-dark);
+  font-family: var(--font-display);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-black);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.videoCard {
+  padding: 17px 18px 18px;
+}
+
+.videoContent {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.videoFrame {
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 2px solid rgba(255, 186, 211, 0.82);
+  border-radius: 13px;
+  background: var(--color-pink-light);
+  box-shadow: 0 10px 20px rgba(232, 79, 156, 0.13);
+}
+
+.videoFrame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.videoCopy {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-width: 0;
+}
+
+.videoTitle {
+  min-width: 0;
+  max-width: 230px;
+  color: #5b342e;
+  font-family: var(--font-display);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.2;
+}
+
+.youtubeButton,
+.storyButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 39px;
+  border-radius: 8px;
+  font-family: var(--font-display);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
+  white-space: nowrap;
+  transition:
+    transform var(--transition-main),
+    box-shadow var(--transition-main),
+    filter var(--transition-main);
+}
+
+.youtubeButton {
+  gap: 7px;
+  padding: 0 17px;
+  border: 1px solid #df4f98;
+  background: linear-gradient(180deg, #fb72b8 0%, #e84f9c 100%);
+  color: var(--color-white);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.42),
+    0 5px 0 rgba(191, 64, 134, 0.15),
+    0 12px 20px rgba(232, 79, 156, 0.2);
+}
+
+.youtubeButton:hover,
+.storyButton:hover {
+  transform: translateY(-2px);
+  filter: saturate(1.04);
+}
+
+.youtubeIcon {
+  position: relative;
+  width: 20px;
+  height: 14px;
+  flex: 0 0 auto;
+  border-radius: 4px;
+  background: var(--color-white);
+}
+
+.youtubeIcon::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 3px;
+  width: 0;
+  height: 0;
+  border-top: 4px solid transparent;
+  border-bottom: 4px solid transparent;
+  border-left: 6px solid var(--color-pink-dark);
+}
+
+.loreCard {
+  display: grid;
+  grid-template-columns: minmax(0, 0.78fr) minmax(270px, 0.92fr);
+  align-items: stretch;
+  gap: 18px;
+  padding: 22px 22px 20px 34px;
+}
+
+.loreCopy {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  color: #5b342e;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.38;
+}
+
+.loreText {
+  max-width: 260px;
+}
+
+.storyButton {
+  align-self: flex-start;
+  gap: 10px;
+  min-width: 172px;
+  min-height: 44px;
+  margin-top: auto;
+  padding: 0 18px;
+  border: 1px solid rgba(118, 147, 215, 0.48);
+  border-radius: 8px;
+  background: linear-gradient(180deg, #a7c7ff 0%, #829fe0 100%);
+  color: var(--color-white);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.48),
+    0 5px 0 rgba(91, 116, 174, 0.16),
+    0 12px 20px rgba(118, 147, 215, 0.18);
+}
+
+.instagramWrap {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 360px;
+  overflow: hidden;
+  border: 2px solid rgba(255, 186, 211, 0.82);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: 0 10px 20px rgba(232, 79, 156, 0.12);
+}
+
+.instagramClip {
+  width: min(100%, 265px);
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #000000;
+  box-shadow: 0 10px 20px rgba(232, 79, 156, 0.12);
+}
+
+.instagramMedia,
+.instagramClip :global(.instagram-media),
+.instagramClip iframe {
+  min-width: 265px !important;
+  width: 265px !important;
+  max-width: 265px !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  transform: translateY(-58px);
+}
+
+.instagramClip iframe {
+  min-height: 620px !important;
+}
+
+@media (max-width: 980px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .section {
+    padding-top: 22px;
+  }
+
+  .loreCard {
+    grid-template-columns: 1fr;
+  }
+
+  .videoCopy {
+    flex-direction: column;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .videoTitle {
+    max-width: 260px;
+    font-size: var(--font-size-xl);
+  }
+
+  .loreCard {
+    padding: 20px 18px;
+  }
+
+  .loreCopy {
+    align-items: center;
+    text-align: center;
+  }
+
+  .loreText {
+    max-width: 320px;
+  }
+
+  .storyButton {
+    align-self: center;
+  }
+
+  .instagramWrap {
+    order: -1;
+    width: 100%;
+    min-height: 360px;
+  }
+}

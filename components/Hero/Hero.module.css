@@ -1,0 +1,429 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 34px 0 48px;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.03fr) minmax(390px, 0.97fr);
+  align-items: center;
+  gap: clamp(18px, 3vw, 44px);
+  min-height: clamp(560px, 66vh, 740px);
+}
+
+.copy {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  min-width: 0;
+  padding-top: 14px;
+  text-align: center;
+}
+
+.titleSticker {
+  width: min(100%, 690px);
+  height: auto;
+  margin-inline: auto;
+  filter: drop-shadow(0 16px 18px rgba(232, 79, 156, 0.12));
+}
+
+.description {
+  width: min(100%, 440px);
+  margin-top: -78px;
+  color: #5b342e;
+  font-family: var(--font-main);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.45;
+  text-wrap: balance;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 22px;
+}
+
+.primaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  border-radius: 9px;
+  font-family: var(--font-display);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
+  white-space: nowrap;
+  transition:
+    transform var(--transition-main),
+    box-shadow var(--transition-main),
+    filter var(--transition-main);
+}
+
+.primaryButton {
+  gap: 8px;
+  min-width: 196px;
+  padding: 0 22px;
+  border: 1px solid #df4f98;
+  background: linear-gradient(180deg, #fb72b8 0%, #e84f9c 100%);
+  color: var(--color-white);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.42),
+    inset 0 0 0 2px rgba(255, 255, 255, 0.18),
+    0 5px 0 rgba(191, 64, 134, 0.18),
+    0 14px 24px rgba(232, 79, 156, 0.23);
+}
+
+.primaryButton:hover {
+  transform: translateY(-2px);
+  filter: saturate(1.04);
+}
+
+.playIcon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 17px;
+  flex: 0 0 auto;
+  border-radius: 5px;
+  background: var(--color-white);
+  box-shadow:
+    inset 0 -1px 0 rgba(232, 79, 156, 0.14),
+    0 1px 4px rgba(124, 41, 88, 0.12);
+}
+
+.playIcon::before {
+  content: "";
+  width: 0;
+  height: 0;
+  margin-left: 2px;
+  border-top: 4px solid transparent;
+  border-bottom: 4px solid transparent;
+  border-left: 7px solid var(--color-pink-dark);
+}
+
+.visual {
+  position: relative;
+  min-width: 0;
+  min-height: 570px;
+}
+
+.frame {
+  position: absolute;
+  inset: 34px 0 24px;
+  overflow: visible;
+  border: 5px solid rgba(255, 143, 198, 0.78);
+  border-radius: 42px;
+  background:
+    linear-gradient(135deg, rgba(255, 240, 247, 0.9), rgba(223, 245, 255, 0.82)),
+    radial-gradient(circle at 80% 16%, rgba(255, 255, 255, 0.92), transparent 26%);
+  box-shadow:
+    0 24px 48px rgba(232, 79, 156, 0.16),
+    inset 0 0 0 6px rgba(255, 255, 255, 0.72);
+  transform: rotate(4deg);
+}
+
+.frame::before {
+  content: "";
+  position: absolute;
+  inset: 13px;
+  z-index: 3;
+  border: 2px dashed rgba(255, 169, 202, 0.72);
+  border-radius: 30px;
+  pointer-events: none;
+}
+
+.photoWrap {
+  position: absolute;
+  inset: 17px;
+  z-index: 1;
+  overflow: hidden;
+  border-radius: 31px;
+  background: var(--color-pink-light);
+  box-shadow:
+    inset 0 0 0 4px rgba(255, 255, 255, 0.75),
+    0 10px 22px rgba(232, 79, 156, 0.14);
+}
+
+.photoWrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.1), transparent 28%),
+    radial-gradient(circle at 74% 18%, rgba(255, 255, 255, 0.18), transparent 30%);
+  pointer-events: none;
+}
+
+.mainPhoto {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 35%;
+}
+
+.decor,
+.photoWrap {
+  position: absolute;
+  pointer-events: none;
+  user-select: none;
+}
+
+.decor {
+  height: auto;
+  object-fit: contain;
+}
+
+.heartTop {
+  right: -32px;
+  top: 64px;
+  z-index: 5;
+  width: 96px;
+  transform: rotate(10deg);
+}
+
+.pawTop {
+  left: -42px;
+  top: 168px;
+  z-index: 5;
+  width: 76px;
+  transform: rotate(-12deg);
+}
+
+.findMe {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 142px minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
+  min-height: 126px;
+  margin-top: -18px;
+  padding: 17px 30px;
+  border: 2px solid rgba(255, 186, 211, 0.96);
+  border-radius: 28px;
+  background:
+    linear-gradient(180deg, rgba(255, 252, 241, 0.95), rgba(255, 241, 247, 0.92)),
+    radial-gradient(circle at 12% 20%, rgba(255, 255, 255, 0.9), transparent 34%);
+  box-shadow:
+    0 16px 32px rgba(232, 79, 156, 0.13),
+    inset 0 0 0 3px rgba(255, 255, 255, 0.68);
+}
+
+.findMe::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border: 2px dashed rgba(255, 169, 202, 0.66);
+  border-radius: 20px;
+  pointer-events: none;
+}
+
+.findLabel,
+.socialList {
+  position: relative;
+  z-index: 1;
+}
+
+.findLabel {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 0 18px;
+  border-radius: 10px;
+  background: var(--color-pink-soft);
+  color: var(--color-pink-dark);
+  font-family: var(--font-display);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-black);
+  line-height: 1;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.78),
+    0 8px 16px rgba(232, 79, 156, 0.12);
+}
+
+.socialList {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(112px, 1fr));
+  gap: 14px;
+}
+
+.socialLink {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 2px;
+  min-height: 88px;
+  padding: 8px 10px 10px;
+  border: 2px solid rgba(255, 186, 211, 0.82);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.62);
+  color: var(--color-pink-dark);
+  font-family: var(--font-display);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
+  text-align: center;
+  box-shadow: 0 8px 16px rgba(232, 79, 156, 0.11);
+  transition:
+    transform var(--transition-main),
+    box-shadow var(--transition-main),
+    filter var(--transition-main);
+}
+
+.socialLink:hover {
+  transform: translateY(-3px);
+  filter: saturate(1.04);
+  box-shadow: 0 13px 22px rgba(232, 79, 156, 0.17);
+}
+
+.socialIcon {
+  width: 62px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.socialName {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1080px) {
+  .inner {
+    grid-template-columns: 1fr;
+    min-height: 0;
+    padding-top: 12px;
+  }
+
+  .description {
+    margin-top: -68px;
+  }
+
+  .visual {
+    width: min(100%, 620px);
+    min-height: 500px;
+    margin-inline: auto;
+  }
+
+  .findMe {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    margin-top: 18px;
+  }
+
+  .socialList {
+    width: 100%;
+  }
+}
+
+@media (max-width: 680px) {
+  .hero {
+    padding-top: 24px;
+  }
+
+  .titleSticker {
+    width: min(112%, 600px);
+    max-width: none;
+  }
+
+  .description {
+    width: min(100%, 360px);
+    margin-top: -52px;
+    font-size: var(--font-size-md);
+  }
+
+  .actions {
+    width: min(100%, 300px);
+  }
+
+  .primaryButton {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .visual {
+    min-height: 420px;
+  }
+
+  .frame {
+    inset: 28px 10px 22px;
+    border-width: 4px;
+    border-radius: 32px;
+  }
+
+  .photoWrap {
+    inset: 13px;
+    border-radius: 23px;
+  }
+
+  .mainPhoto {
+    object-position: 50% 33%;
+  }
+
+  .heartTop {
+    right: -18px;
+    width: 72px;
+  }
+
+  .pawTop {
+    left: -22px;
+    width: 58px;
+  }
+
+  .findMe {
+    padding: 16px 14px;
+    border-radius: 22px;
+  }
+
+  .findMe::before {
+    inset: 7px;
+    border-radius: 16px;
+  }
+
+  .findLabel {
+    min-height: 46px;
+    font-size: var(--font-size-md);
+  }
+
+  .socialList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .socialLink {
+    min-height: 82px;
+    font-size: var(--font-size-xs);
+  }
+
+}
+
+@media (max-width: 420px) {
+  .description {
+    margin-top: -40px;
+  }
+
+  .visual {
+    min-height: 356px;
+  }
+
+  .frame {
+    inset: 22px 7px 18px;
+  }
+
+  .photoWrap {
+    inset: 11px;
+    border-radius: 21px;
+  }
+
+  .socialList {
+    grid-template-columns: 1fr;
+  }
+}
