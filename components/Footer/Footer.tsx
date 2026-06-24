@@ -49,10 +49,10 @@ export default function Footer() {
         <a className={styles.logoLink} href="#home" aria-label="HamsterGirl home">
           <Image
             className={styles.logo}
-            src="/images/logo.png"
+            src="/images/logo-2.png"
             alt="HamsterGirl"
-            width={1024}
-            height={1024}
+            width={1250}
+            height={1113}
           />
         </a>
 

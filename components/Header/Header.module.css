@@ -50,7 +50,7 @@
   top: -21px;
   display: block;
   width: 181px;
-  aspect-ratio: 1;
+  aspect-ratio: 1250 / 1113;
   transform: rotate(-2deg);
   transition:
     transform var(--transition-main),

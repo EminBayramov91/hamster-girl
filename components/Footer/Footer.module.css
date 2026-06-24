@@ -45,7 +45,7 @@
 .logoLink {
   display: block;
   width: 148px;
-  aspect-ratio: 1;
+  aspect-ratio: 1250 / 1113;
   justify-self: start;
   transform: rotate(-3deg);
   transition:
