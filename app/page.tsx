@@ -1,6 +1,8 @@
 import { Header } from "@/components/Header/Header";
 import Footer from "@/components/Footer/Footer";
 import { Hero } from "@/components/Hero/Hero";
+import { FindMeSection } from "@/components/FindMeSection/FindMeSection";
+import { AboutSection } from "@/components/AboutSection/AboutSection";
 import { FeaturedSection } from "@/components/FeaturedSection/FeaturedSection";
 
 export default function Home() {
@@ -10,6 +12,8 @@ export default function Home() {
 
         <main>
           <Hero />
+          <FindMeSection />
+          <AboutSection />
           <FeaturedSection />
         </main>
         <Footer />

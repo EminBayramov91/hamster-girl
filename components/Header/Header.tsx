@@ -19,8 +19,8 @@ export function Header() {
             className={styles.logo}
             src="/images/logo-2.png"
             alt="HamsterGirl"
-            width={1250}
-            height={1113}
+            width={500}
+            height={445}
             priority
           />
         </a>

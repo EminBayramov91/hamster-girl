@@ -6,6 +6,7 @@
 .grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: stretch;
   gap: 16px;
 }
 
@@ -153,10 +154,10 @@
 
 .loreCard {
   display: grid;
-  grid-template-columns: minmax(0, 0.78fr) minmax(270px, 0.92fr);
+  grid-template-columns: minmax(0, 0.9fr) minmax(210px, 0.72fr);
   align-items: stretch;
-  gap: 18px;
-  padding: 22px 22px 20px 34px;
+  gap: 16px;
+  padding: 18px 20px 18px 28px;
 }
 
 .loreCopy {
@@ -200,7 +201,7 @@
   display: grid;
   place-items: center;
   min-width: 0;
-  min-height: 360px;
+  min-height: 0;
   overflow: hidden;
   border: 2px solid rgba(255, 186, 211, 0.82);
   border-radius: 14px;
@@ -209,7 +210,7 @@
 }
 
 .instagramClip {
-  width: min(100%, 265px);
+  width: min(100%, 214px);
   aspect-ratio: 9 / 16;
   overflow: hidden;
   border-radius: 12px;
@@ -220,18 +221,18 @@
 .instagramMedia,
 .instagramClip :global(.instagram-media),
 .instagramClip iframe {
-  min-width: 265px !important;
-  width: 265px !important;
-  max-width: 265px !important;
+  min-width: 214px !important;
+  width: 214px !important;
+  max-width: 214px !important;
   margin: 0 !important;
   border: 0 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
-  transform: translateY(-58px);
+  transform: translateY(-46px);
 }
 
 .instagramClip iframe {
-  min-height: 620px !important;
+  min-height: 510px !important;
 }
 
 @media (max-width: 980px) {
@@ -281,5 +282,22 @@
     order: -1;
     width: 100%;
     min-height: 360px;
+  }
+
+  .instagramClip {
+    width: min(100%, 265px);
+  }
+
+  .instagramMedia,
+  .instagramClip :global(.instagram-media),
+  .instagramClip iframe {
+    min-width: 265px !important;
+    width: 265px !important;
+    max-width: 265px !important;
+    transform: translateY(-58px);
+  }
+
+  .instagramClip iframe {
+    min-height: 620px !important;
   }
 }

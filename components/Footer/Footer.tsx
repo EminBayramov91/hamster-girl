@@ -4,42 +4,49 @@ import styles from "./Footer.module.css";
 const socialLinks = [
   {
     label: "Instagram",
-    href: "#instagram",
+    href: "https://www.instagram.com/faina_valentine?igsh=aHY5aDF4cXZ6OXc2&utm_source=qr",
     icon: "/icons/sticker_instagram.png",
   },
   {
     label: "YouTube",
-    href: "#youtube",
+    href: "https://youtube.com/@hamstergirlnya?si=-x_cBVl4eq7VGSOO",
     icon: "/icons/sticker_youtube.png",
   },
   {
     label: "TikTok",
-    href: "#tiktok",
+    href: "http://tiktok.com/@faina_valentine",
     icon: "/icons/sticker_tiktok.png",
   },
   {
     label: "Twitch",
-    href: "#twitch",
+    href: "https://www.twitch.tv/hamstergirlnya",
     icon: "/icons/sticker_twitch.png",
   },
   {
     label: "Discord",
-    href: "#discord",
+    href: "https://discord.gg/VYJfjf6Tn",
     icon: "/icons/sticker_discord.png",
   },
   {
+    label: "Fiverr",
+    href: "https://www.fiverr.com/s/Q789kP1",
+    icon: "/icons/sticker_fiverr.png",
+  },
+  {
+    label: "Patreon",
+    href: "https://patreon.com/hamstergirlnya?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink",
+    icon: "/icons/sticker_patreon.png",
+  },
+  {
+    label: "X",
+    href: "https://x.com/fainavalentine?s=11",
+    icon: "/icons/sticker_x.png",
+  },
+  {
     label: "Email",
-    href: "mailto:hello@hamstergirl.com",
+    href: "mailto:fainavalentine@gmail.com",
     icon: "/icons/sticker_mail.png",
   },
-];
-
-const quickLinks = [
-  { label: "About Me", href: "#about" },
-  { label: "Characters", href: "#characters" },
-  { label: "Outfits", href: "#outfits" },
-  { label: "Finds", href: "#finds" },
-  { label: "Work With Me", href: "#work-with-me" },
 ];
 
 export default function Footer() {
@@ -51,8 +58,8 @@ export default function Footer() {
             className={styles.logo}
             src="/images/logo-2.png"
             alt="HamsterGirl"
-            width={1250}
-            height={1113}
+            width={500}
+            height={445}
           />
         </a>
 
@@ -64,14 +71,19 @@ export default function Footer() {
           <ul className={styles.socialList}>
             {socialLinks.map((item) => (
               <li key={item.label}>
-                <a className={styles.socialLink} href={item.href}>
+                <a
+                  className={styles.socialLink}
+                  href={item.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <span className={styles.socialIconWrap}>
                     <Image
                       className={styles.socialIcon}
                       src={item.icon}
                       alt=""
-                      width={320}
-                      height={260}
+                      width={400}
+                      height={400}
                     />
                   </span>
                   <span className={styles.socialLabel}>{item.label}</span>
@@ -80,22 +92,6 @@ export default function Footer() {
             ))}
           </ul>
         </section>
-
-        <div className={styles.infoSection}>
-          <nav className={styles.quickLinks} aria-label="Footer navigation">
-            <h2 className={styles.quickTitle}>QUICK LINKS</h2>
-            {quickLinks.map((item) => (
-              <a key={item.href} className={styles.quickLink} href={item.href}>
-                {item.label}
-              </a>
-            ))}
-          </nav>
-
-          <p className={styles.copyright}>
-            © 2026 HamsterGirl
-            All rights reserved
-          </p>
-        </div>
 
         <span className={styles.paw} aria-hidden="true" />
       </div>

@@ -1,13 +1,15 @@
 import Script from "next/script";
 import styles from "./FeaturedSection.module.css";
 
+const instagramReelUrl = "https://www.instagram.com/reel/DT2XM7GDInP/";
+
 export function FeaturedSection() {
   return (
     <section className={styles.section} id="youtube">
       <div className={`container ${styles.grid}`}>
         <article className={styles.videoCard} aria-labelledby="featured-video">
           <h2 className={styles.cardTitle} id="featured-video">
-            <span aria-hidden="true">♥</span>
+            <span aria-hidden="true">&hearts;</span>
             Featured Video
           </h2>
 
@@ -38,7 +40,7 @@ export function FeaturedSection() {
         <article className={styles.loreCard} aria-labelledby="chomp-lore">
           <div className={styles.loreCopy}>
             <h2 className={styles.cardTitle} id="chomp-lore">
-              <span aria-hidden="true">🐾</span>
+              <span aria-hidden="true">&hearts;</span>
               Chomp Chomp Lore
             </h2>
 
@@ -48,9 +50,14 @@ export function FeaturedSection() {
               CHOMP.
             </p>
 
-            <a className={styles.storyButton} href="#about">
-              <span>Read the full story</span>
-              <span aria-hidden="true">→</span>
+            <a
+              className={styles.storyButton}
+              href={instagramReelUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span>View on Instagram</span>
+              <span aria-hidden="true">&rarr;</span>
             </a>
           </div>
 
@@ -58,14 +65,10 @@ export function FeaturedSection() {
             <div className={styles.instagramClip}>
               <blockquote
                 className={`instagram-media ${styles.instagramMedia}`}
-                data-instgrm-permalink="https://www.instagram.com/reel/DT2XM7GDInP/?utm_source=ig_embed&utm_campaign=loading"
+                data-instgrm-permalink={`${instagramReelUrl}?utm_source=ig_embed&utm_campaign=loading`}
                 data-instgrm-version="14"
               >
-                <a
-                  href="https://www.instagram.com/reel/DT2XM7GDInP/"
-                  target="_blank"
-                  rel="noreferrer"
-                >
+                <a href={instagramReelUrl} target="_blank" rel="noreferrer">
                   View this post on Instagram
                 </a>
               </blockquote>
