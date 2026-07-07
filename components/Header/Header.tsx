@@ -1,3 +1,6 @@
+"use client";
+
+import { useRef } from "react";
 import Image from "next/image";
 import styles from "./Header.module.css";
 
@@ -12,10 +15,15 @@ const navigationItems = [
   { label: "Find me", href: "#find-me" },
 ];
 
-const emailComposeUrl =
-  "https://mail.google.com/mail/?view=cm&fs=1&to=fainavalentine@gmail.com";
+const emailHref = "mailto:fainavalentine@gmail.com";
 
 export function Header() {
+  const mobileMenuRef = useRef<HTMLDetailsElement>(null);
+
+  const closeMobileMenu = () => {
+    mobileMenuRef.current?.removeAttribute("open");
+  };
+
   return (
     <header className={styles.header}>
       <div className={styles.shell}>
@@ -42,19 +50,14 @@ export function Header() {
           ))}
         </nav>
 
-        <a
-          className={styles.connectButton}
-          href={emailComposeUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <a className={styles.connectButton} href={emailHref}>
           <span className={styles.connectIcon} aria-hidden="true">
             &#9825;
           </span>
           <span>Let&apos;s Connect</span>
         </a>
 
-        <details className={styles.mobileMenu}>
+        <details className={styles.mobileMenu} ref={mobileMenuRef}>
           <summary className={styles.burgerButton} aria-label="Open navigation menu">
             <span className={styles.burgerLine} />
             <span className={styles.burgerLine} />
@@ -69,6 +72,7 @@ export function Header() {
                   item.active ? styles.mobileActive : ""
                 }`}
                 href={item.href}
+                onClick={closeMobileMenu}
               >
                 {item.label}
               </a>
@@ -76,9 +80,8 @@ export function Header() {
 
             <a
               className={`${styles.connectButton} ${styles.mobileConnect}`}
-              href={emailComposeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={emailHref}
+              onClick={closeMobileMenu}
             >
               <span className={styles.connectIcon} aria-hidden="true">
                 &#9825;

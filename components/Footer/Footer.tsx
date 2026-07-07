@@ -44,7 +44,7 @@ const socialLinks = [
   },
   {
     label: "Email",
-    href: "https://mail.google.com/mail/?view=cm&fs=1&to=fainavalentine@gmail.com",
+    href: "mailto:fainavalentine@gmail.com",
     icon: "/icons/sticker_mail.png",
   },
 ];
@@ -69,13 +69,15 @@ export default function Footer() {
           </h2>
 
           <ul className={styles.socialList}>
-            {socialLinks.map((item) => (
+            {socialLinks.map((item) => {
+              const isExternal = item.href.startsWith("http");
+              return (
               <li key={item.label}>
                 <a
                   className={styles.socialLink}
                   href={item.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  target={isExternal ? "_blank" : undefined}
+                  rel={isExternal ? "noopener noreferrer" : undefined}
                 >
                   <span className={styles.socialIconWrap}>
                     <Image
@@ -89,7 +91,8 @@ export default function Footer() {
                   <span className={styles.socialLabel}>{item.label}</span>
                 </a>
               </li>
-            ))}
+              );
+            })}
           </ul>
         </section>
 

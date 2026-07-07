@@ -44,7 +44,7 @@ const socialLinks = [
   },
   {
     label: "Email",
-    href: "https://mail.google.com/mail/?view=cm&fs=1&to=fainavalentine@gmail.com",
+    href: "mailto:fainavalentine@gmail.com",
     icon: "/icons/sticker_mail.png",
   },
 ];
@@ -62,13 +62,15 @@ export function FindMeSection() {
         </div>
 
         <ul className={styles.socialList} aria-label="Social links">
-          {socialLinks.map((item) => (
+          {socialLinks.map((item) => {
+            const isExternal = item.href.startsWith("http");
+            return (
             <li key={item.label}>
               <a
                 className={styles.socialLink}
                 href={item.href}
-                target="_blank"
-                rel="noopener noreferrer"
+                target={isExternal ? "_blank" : undefined}
+                rel={isExternal ? "noopener noreferrer" : undefined}
               >
                 <Image
                   className={styles.socialIcon}
@@ -80,7 +82,8 @@ export function FindMeSection() {
                 <span className={styles.socialName}>&hearts; {item.label}</span>
               </a>
             </li>
-          ))}
+            );
+          })}
         </ul>
       </div>
     </section>
