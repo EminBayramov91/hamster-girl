@@ -4,6 +4,7 @@ import { Hero } from "@/components/Hero/Hero";
 import { FindMeSection } from "@/components/FindMeSection/FindMeSection";
 import { AboutSection } from "@/components/AboutSection/AboutSection";
 import { FeaturedSection } from "@/components/FeaturedSection/FeaturedSection";
+import { FromYouSection } from "@/components/FromYouSection/FromYouSection";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
           <FindMeSection />
           <AboutSection />
           <FeaturedSection />
+          <FromYouSection />
         </main>
         <Footer />
       </>

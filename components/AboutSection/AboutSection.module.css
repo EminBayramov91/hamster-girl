@@ -207,7 +207,7 @@
   justify-content: center;
   flex-wrap: wrap;
   gap: 22px;
-  margin-top: 16px;
+  margin-top: 28px;
 }
 
 .characterItem {
@@ -225,6 +225,12 @@
   aspect-ratio: 1 / 1;
   overflow: hidden;
   border-radius: 50%;
+  cursor: pointer;
+  transition: transform var(--transition-main);
+}
+
+.characterAvatar:hover {
+  transform: scale(1.08);
 }
 
 .characterAvatar img {
@@ -252,7 +258,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 16px;
+  gap: 28px;
   padding: 26px 32px 30px;
 }
 

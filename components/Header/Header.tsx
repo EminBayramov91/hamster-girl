@@ -10,6 +10,9 @@ const navigationItems = [
   { label: "Work With Me", href: "#work-with-me" },
 ];
 
+const emailComposeUrl =
+  "https://mail.google.com/mail/?view=cm&fs=1&to=fainavalentine@gmail.com";
+
 export function Header() {
   return (
     <header className={styles.header}>
@@ -37,7 +40,12 @@ export function Header() {
           ))}
         </nav>
 
-        <a className={styles.connectButton} href="#work-with-me">
+        <a
+          className={styles.connectButton}
+          href={emailComposeUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           <span className={styles.connectIcon} aria-hidden="true">
             &#9825;
           </span>
@@ -66,7 +74,9 @@ export function Header() {
 
             <a
               className={`${styles.connectButton} ${styles.mobileConnect}`}
-              href="#work-with-me"
+              href={emailComposeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
             >
               <span className={styles.connectIcon} aria-hidden="true">
                 &#9825;

@@ -44,7 +44,7 @@ const socialLinks = [
   },
   {
     label: "Email",
-    href: "mailto:fainavalentine@gmail.com",
+    href: "https://mail.google.com/mail/?view=cm&fs=1&to=fainavalentine@gmail.com",
     icon: "/icons/sticker_mail.png",
   },
 ];
