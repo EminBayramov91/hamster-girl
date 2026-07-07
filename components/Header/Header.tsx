@@ -3,11 +3,13 @@ import styles from "./Header.module.css";
 
 const navigationItems = [
   { label: "Home", href: "#home", active: true },
+  { label: "Plush", href: "#plush" },
   { label: "About", href: "#about" },
   { label: "Characters", href: "#characters" },
   { label: "Outfits", href: "#outfits" },
-  { label: "Finds", href: "#finds" },
-  { label: "Work With Me", href: "#work-with-me" },
+  { label: "Featured", href: "#youtube" },
+  { label: "From You", href: "#finds" },
+  { label: "Find me", href: "#find-me" },
 ];
 
 const emailComposeUrl =

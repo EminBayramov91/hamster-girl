@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Fredoka, Nunito, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -53,6 +53,10 @@ export const metadata: Metadata = {
     description:
         "Cute gaming moments, cozy outfits, cats, snacks, videos, links, and collaborations.",
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#ff8fc6",
 };
 
 export default function RootLayout({

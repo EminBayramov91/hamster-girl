@@ -177,7 +177,11 @@ export function AboutSection() {
 
           <div className={styles.divider} aria-hidden="true" />
 
-          <div className={styles.charactersRow} aria-labelledby="characters-title">
+          <div
+            className={styles.charactersRow}
+            id="characters"
+            aria-labelledby="characters-title"
+          >
             <h2 className={styles.cardTitle} id="characters-title">
               <span aria-hidden="true">🐾</span>
               <span>Main Characters</span>
@@ -204,7 +208,11 @@ export function AboutSection() {
 
           <div className={styles.divider} aria-hidden="true" />
 
-          <div className={styles.outfitsRow} aria-labelledby="outfits-title">
+          <div
+            className={styles.outfitsRow}
+            id="outfits"
+            aria-labelledby="outfits-title"
+          >
             <h2 className={styles.cardTitle} id="outfits-title">
               <span aria-hidden="true">🐾</span>
               <span>Outfits &amp; Character Skins</span>

@@ -1,24 +1,26 @@
-import { Header } from "@/components/Header/Header";
+import {Header} from "@/components/Header/Header";
 import Footer from "@/components/Footer/Footer";
-import { Hero } from "@/components/Hero/Hero";
-import { FindMeSection } from "@/components/FindMeSection/FindMeSection";
-import { AboutSection } from "@/components/AboutSection/AboutSection";
-import { FeaturedSection } from "@/components/FeaturedSection/FeaturedSection";
-import { FromYouSection } from "@/components/FromYouSection/FromYouSection";
+import {Hero} from "@/components/Hero/Hero";
+import {FindMeSection} from "@/components/FindMeSection/FindMeSection";
+import {AboutSection} from "@/components/AboutSection/AboutSection";
+import {FeaturedSection} from "@/components/FeaturedSection/FeaturedSection";
+import {FromYouSection} from "@/components/FromYouSection/FromYouSection";
+import {PlushSection} from "@/components/PlushSection/PlushSection";
 
 export default function Home() {
-  return (
-      <>
-        <Header />
+    return (
+        <>
+            <Header/>
 
-        <main>
-          <Hero />
-          <FindMeSection />
-          <AboutSection />
-          <FeaturedSection />
-          <FromYouSection />
-        </main>
-        <Footer />
-      </>
-  );
+            <main>
+                <Hero/>
+                <PlushSection/>
+                <AboutSection/>
+                <FeaturedSection/>
+                <FromYouSection/>
+                <FindMeSection/>
+            </main>
+            <Footer/>
+        </>
+    );
 }

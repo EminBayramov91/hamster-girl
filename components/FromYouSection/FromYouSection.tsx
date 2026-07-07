@@ -82,8 +82,8 @@ export function FromYouSection() {
             <span>From You</span>
           </h2>
           <p className={styles.subtitle}>
-            <span aria-hidden="true">&hearts;</span> Your fanarts, messages &amp;
-            cute moments
+            <span aria-hidden="true">&hearts;</span>
+            <span>Your fanarts, messages &amp; cute moments</span>
           </p>
         </div>
 

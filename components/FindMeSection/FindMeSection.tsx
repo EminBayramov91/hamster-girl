@@ -51,7 +51,11 @@ const socialLinks = [
 
 export function FindMeSection() {
   return (
-    <section className={styles.section} aria-labelledby="find-me-title">
+    <section
+      className={styles.section}
+      id="find-me"
+      aria-labelledby="find-me-title"
+    >
       <div className={`container ${styles.shell}`}>
         <div className={styles.findLabel}>
           <h2 id="find-me-title">Find me</h2>
