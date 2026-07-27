@@ -15,22 +15,28 @@ const submissions = [
     alt: "Fan art — CHOMP graffiti portrait by black_dust6",
   },
   {
+    src: "/images/from-you/from-you-8.jpg",
+    width: 1179,
+    height: 1324,
+    alt: "Fan sketch portrait of Faina Valentine by Fenrir",
+  },
+  {
     src: "/images/from-you/from-you-2.jpg",
     width: 1200,
     height: 1200,
     alt: "Fan sketch of the Chomp Chomp crew by Shery",
   },
   {
-    src: "/images/from-you/from-you-3.jpg",
-    width: 900,
-    height: 1200,
-    alt: "Fan portrait sketch by Sheryl",
-  },
-  {
     src: "/images/from-you/from-you-4.jpg",
     width: 1170,
     height: 1031,
     alt: "Chibi comic — Snack time, husband!",
+  },
+  {
+    src: "/images/from-you/from-you-3.jpg",
+    width: 900,
+    height: 1200,
+    alt: "Fan portrait sketch by Sheryl",
   },
   {
     src: "/images/from-you/from-you-5.jpg",

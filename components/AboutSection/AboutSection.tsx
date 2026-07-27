@@ -4,11 +4,14 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import styles from "./AboutSection.module.css";
 
-const characters = [
+const catsInstagramUrl = "https://www.instagram.com/itachi_nyaaa/";
+const eminInstagramUrl = "https://www.instagram.com/eminbairamov/";
+
+const characters: Array<{ name: string; image: string; href?: string }> = [
   { name: "Faina", image: "/images/characters/faina.png" },
-  { name: "Emin", image: "/images/characters/emin.png" },
-  { name: "Itachi", image: "/images/characters/itachi.png" },
-  { name: "Mochi", image: "/images/characters/mochi.png" },
+  { name: "Emin", image: "/images/characters/emin.png", href: eminInstagramUrl },
+  { name: "Itachi", image: "/images/characters/itachi.png", href: catsInstagramUrl },
+  { name: "Mochi", image: "/images/characters/mochi.png", href: catsInstagramUrl },
 ];
 
 const outfits = [
@@ -190,14 +193,31 @@ export function AboutSection() {
             <ul className={styles.charactersList}>
               {characters.map((character) => (
                 <li key={character.name} className={styles.characterItem}>
-                  <span className={styles.characterAvatar}>
-                    <Image
-                      src={character.image}
-                      alt={character.name}
-                      width={240}
-                      height={240}
-                    />
-                  </span>
+                  {character.href ? (
+                    <a
+                      className={styles.characterAvatar}
+                      href={character.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label={`${character.name} on Instagram`}
+                    >
+                      <Image
+                        src={character.image}
+                        alt={character.name}
+                        width={240}
+                        height={240}
+                      />
+                    </a>
+                  ) : (
+                    <span className={styles.characterAvatar}>
+                      <Image
+                        src={character.image}
+                        alt={character.name}
+                        width={240}
+                        height={240}
+                      />
+                    </span>
+                  )}
                   <span className={styles.characterName}>
                     <span aria-hidden="true">&hearts;</span> {character.name}
                   </span>

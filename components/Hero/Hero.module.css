@@ -222,8 +222,8 @@
   }
 
   .titleSticker {
-    width: min(112%, 600px);
-    max-width: none;
+    width: min(100%, 600px);
+    max-width: 100%;
   }
 
   .description {

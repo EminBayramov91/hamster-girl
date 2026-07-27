@@ -13,11 +13,6 @@ const socialLinks = [
     icon: "/icons/sticker_youtube.png",
   },
   {
-    label: "TikTok",
-    href: "http://tiktok.com/@faina_valentine",
-    icon: "/icons/sticker_tiktok.png",
-  },
-  {
     label: "Twitch",
     href: "https://www.twitch.tv/hamstergirlnya",
     icon: "/icons/sticker_twitch.png",
@@ -28,19 +23,24 @@ const socialLinks = [
     icon: "/icons/sticker_discord.png",
   },
   {
-    label: "Fiverr",
-    href: "https://www.fiverr.com/s/Q789kP1",
-    icon: "/icons/sticker_fiverr.png",
-  },
-  {
     label: "Patreon",
     href: "https://patreon.com/hamstergirlnya?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink",
     icon: "/icons/sticker_patreon.png",
   },
   {
+    label: "TikTok",
+    href: "http://tiktok.com/@faina_valentine",
+    icon: "/icons/sticker_tiktok.png",
+  },
+  {
     label: "X",
     href: "https://x.com/fainavalentine?s=11",
     icon: "/icons/sticker_x.png",
+  },
+  {
+    label: "Fiverr",
+    href: "https://www.fiverr.com/s/Q789kP1",
+    icon: "/icons/sticker_fiverr.png",
   },
   {
     label: "Email",

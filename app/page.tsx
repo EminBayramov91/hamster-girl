@@ -14,11 +14,11 @@ export default function Home() {
 
             <main>
                 <Hero/>
-                <PlushSection/>
-                <AboutSection/>
                 <FeaturedSection/>
-                <FromYouSection/>
                 <FindMeSection/>
+                <AboutSection/>
+                <FromYouSection/>
+                <PlushSection/>
             </main>
             <Footer/>
         </>

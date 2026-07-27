@@ -1,6 +1,8 @@
 import Image from "next/image";
 import styles from "./Hero.module.css";
 
+const youtubeChannelUrl = "https://youtube.com/@hamstergirlnya?si=JVefhNQ4yHyfneII";
+
 export function Hero() {
     return (
         <section className={styles.hero} id="home">
@@ -26,7 +28,12 @@ export function Hero() {
                     </p>
 
                     <div className={styles.actions}>
-                        <a className={styles.primaryButton} href="#youtube">
+                        <a
+                            className={styles.primaryButton}
+                            href={youtubeChannelUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
                             <span className={styles.playIcon} aria-hidden="true"/>
                             <span>Watch on YouTube</span>
                         </a>

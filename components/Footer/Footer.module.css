@@ -1,5 +1,5 @@
 .footer {
-  padding: 22px 14px 0;
+  padding: 22px 14px 15px;
 }
 
 .shell {
@@ -14,8 +14,7 @@
   padding: 22px 76px 22px 42px;
   overflow: hidden;
   border: 2px solid rgba(255, 186, 211, 0.96);
-  border-bottom: 0;
-  border-radius: 32px 32px 0 0;
+  border-radius: 32px;
   background:
     radial-gradient(circle at 8% 10%, rgba(255, 255, 255, 0.96), transparent 30%),
     linear-gradient(180deg, rgba(255, 252, 241, 0.96), rgba(255, 241, 247, 0.91));
@@ -27,10 +26,9 @@
 .shell::before {
   content: "";
   position: absolute;
-  inset: 11px 12px -2px;
+  inset: 11px 12px;
   border: 2px dashed rgba(255, 169, 202, 0.7);
-  border-bottom: 0;
-  border-radius: 24px 24px 0 0;
+  border-radius: 24px;
   pointer-events: none;
 }
 
@@ -203,12 +201,12 @@
     justify-items: center;
     gap: 16px;
     padding: 24px 18px 26px;
-    border-radius: 26px 26px 0 0;
+    border-radius: 26px;
   }
 
   .shell::before {
-    inset: 9px 9px -2px;
-    border-radius: 19px 19px 0 0;
+    inset: 9px;
+    border-radius: 19px;
   }
 
   .logoLink {

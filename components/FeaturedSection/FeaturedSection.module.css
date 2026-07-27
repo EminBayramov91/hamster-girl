@@ -79,20 +79,23 @@
 
 .videoCopy {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+  justify-content: flex-start;
+  gap: 10px;
   min-width: 0;
+  text-align: center;
 }
 
 .videoTitle {
   min-width: 0;
-  max-width: 230px;
+  max-width: 100%;
   color: #5b342e;
   font-family: var(--font-display);
   font-size: var(--font-size-xl);
   font-weight: var(--font-weight-bold);
   line-height: 1.2;
+  white-space: nowrap;
 }
 
 .youtubeButton,
@@ -154,10 +157,11 @@
 
 .loreCard {
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(210px, 0.72fr);
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: stretch;
-  gap: 16px;
-  padding: 18px 20px 18px 28px;
+  justify-content: space-between;
+  gap: 17px;
+  padding: 18px 17px 24px;
 }
 
 .loreCopy {
@@ -198,14 +202,21 @@
     0 12px 20px rgba(118, 147, 215, 0.18);
 }
 
+.loreHamster {
+  display: none;
+}
+
 .instagramWrap {
   position: relative;
   z-index: 1;
   display: grid;
-  place-items: center;
+  place-items: center end;
+  justify-self: end;
+  width: 306px;
   min-width: 0;
-  min-height: 0;
-  overflow: hidden;
+  min-height: 462px;
+  overflow: visible;
+  padding: 5px;
   border: 2px solid rgba(255, 186, 211, 0.82);
   border-radius: 14px;
   background: rgba(255, 255, 255, 0.72);
@@ -213,34 +224,81 @@
 }
 
 .instagramClip {
-  width: min(100%, 214px);
-  aspect-ratio: 9 / 16;
+  width: 100%;
+  height: 448px;
   overflow: hidden;
   border-radius: 12px;
-  background: #000000;
+  background: var(--color-white);
   box-shadow: 0 10px 20px rgba(232, 79, 156, 0.12);
 }
 
 .instagramMedia,
 .instagramClip :global(.instagram-media),
 .instagramClip iframe {
-  min-width: 214px !important;
-  width: 214px !important;
-  max-width: 214px !important;
+  position: relative !important;
+  left: 50% !important;
+  min-width: 326px !important;
+  width: 326px !important;
+  max-width: 326px !important;
   margin: 0 !important;
   border: 0 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
-  transform: translateY(-46px);
+  transform: translateX(-50%) translateY(-52px) scale(0.86);
+  transform-origin: top center;
 }
 
 .instagramClip iframe {
-  min-height: 510px !important;
+  min-height: 660px !important;
 }
 
-@media (max-width: 980px) {
+@keyframes loreHamsterWiggle {
+  0% {
+    transform: translate(-96px, 4px) rotate(-5deg);
+  }
+
+  25% {
+    transform: translate(-28px, -10px) rotate(3deg);
+  }
+
+  50% {
+    transform: translate(70px, 2px) rotate(5deg);
+  }
+
+  75% {
+    transform: translate(12px, 12px) rotate(-3deg);
+  }
+
+  100% {
+    transform: translate(-96px, 4px) rotate(-5deg);
+  }
+}
+
+@media (max-width: 1208px) {
   .grid {
     grid-template-columns: 1fr;
+  }
+
+  .loreText {
+    max-width: 520px;
+  }
+
+  .loreHamster {
+    position: absolute;
+    right: 360px;
+    bottom: 58px;
+    z-index: 1;
+    display: block;
+    width: clamp(130px, 16vw, 185px);
+    pointer-events: none;
+    opacity: 0.96;
+    filter: drop-shadow(0 12px 18px rgba(232, 79, 156, 0.16));
+    animation: loreHamsterWiggle 7.2s ease-in-out infinite;
+  }
+
+  .loreHamster img {
+    width: 100%;
+    height: auto;
   }
 }
 
@@ -253,19 +311,21 @@
     grid-template-columns: 1fr;
   }
 
+  .loreHamster {
+    display: none;
+  }
+
   .videoCopy {
-    flex-direction: column;
     justify-items: center;
-    text-align: center;
   }
 
   .videoTitle {
-    max-width: 260px;
+    max-width: 100%;
     font-size: var(--font-size-xl);
   }
 
   .loreCard {
-    padding: 20px 18px;
+    padding: 20px 17px 24px;
   }
 
   .loreCopy {
@@ -284,23 +344,25 @@
   .instagramWrap {
     order: -1;
     width: 100%;
-    min-height: 360px;
+    place-items: center;
+    min-height: 444px;
   }
 
   .instagramClip {
-    width: min(100%, 265px);
+    width: min(100%, 280px);
+    height: 430px;
   }
 
   .instagramMedia,
   .instagramClip :global(.instagram-media),
   .instagramClip iframe {
-    min-width: 265px !important;
-    width: 265px !important;
-    max-width: 265px !important;
-    transform: translateY(-58px);
+    min-width: 326px !important;
+    width: 326px !important;
+    max-width: 326px !important;
+    transform: translateX(-50%) translateY(-52px) scale(0.86);
   }
 
   .instagramClip iframe {
-    min-height: 620px !important;
+    min-height: 660px !important;
   }
 }
