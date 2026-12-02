@@ -19,7 +19,7 @@ const socialLinks = [
   },
   {
     label: "Discord",
-    href: "https://discord.gg/VYJfjf6Tn",
+    href: "https://discord.gg/ZRqQQHk9J",
     icon: "/icons/sticker_discord.png",
   },
   {
