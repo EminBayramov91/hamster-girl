@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import styles from "./AboutSection.module.css";
+import { usePageScrollLock } from "../usePageScrollLock";
 
 const catsInstagramUrl = "https://www.instagram.com/itachi_nyaaa/";
 const eminInstagramUrl = "https://www.instagram.com/eminbairamov/";
@@ -101,6 +102,8 @@ export function AboutSection() {
   const [activeOutfit, setActiveOutfit] = useState<number | null>(null);
   const galleryRef = useRef<HTMLUListElement>(null);
 
+  usePageScrollLock(modalOpen || activeOutfit !== null);
+
   useEffect(() => {
     if (!modalOpen && activeOutfit === null) return;
 
@@ -129,10 +132,10 @@ export function AboutSection() {
             <div className={styles.aboutPhotoWrap}>
               <Image
                 className={styles.aboutPhoto}
-                src="/images/about/about-me-photo.png"
+                src="/images/about/about-me-photo-final.png"
                 alt="Faina wearing cat-ear headphones, surrounded by cute stickers"
-                width={1100}
-                height={965}
+                width={1312}
+                height={1199}
               />
             </div>
 

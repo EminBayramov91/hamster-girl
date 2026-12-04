@@ -29,7 +29,7 @@ const socialLinks = [
   },
   {
     label: "TikTok",
-    href: "http://tiktok.com/@faina_valentine",
+    href: "https://www.tiktok.com/@faina_valentinee?_r=1&_t=ZS-9BvSBLDVJ3M",
     icon: "/icons/sticker_tiktok.png",
   },
   {

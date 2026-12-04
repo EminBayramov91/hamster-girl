@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import styles from "./FromYouSection.module.css";
+import { usePageScrollLock } from "../usePageScrollLock";
 
 const emailComposeUrl =
   "https://mail.google.com/mail/?view=cm&fs=1&to=fainavalentine@gmail.com";
@@ -61,6 +62,8 @@ const submissions = [
 export function FromYouSection() {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
   const galleryRef = useRef<HTMLUListElement>(null);
+
+  usePageScrollLock(activeIndex !== null);
 
   useEffect(() => {
     if (activeIndex === null) return;

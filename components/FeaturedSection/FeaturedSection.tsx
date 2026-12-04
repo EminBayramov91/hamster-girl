@@ -7,7 +7,7 @@ import styles from "./FeaturedSection.module.css";
 
 const instagramReelUrl = "https://www.instagram.com/reel/DT2XM7GDInP/";
 const instagramProfileUrl = "https://www.instagram.com/faina_valentine?igsh=aHY5aDF4cXZ6OXc2&utm_source=qr";
-const youtubeChannelUrl = "https://youtube.com/@hamstergirlnya?si=JVefhNQ4yHyfneII";
+const featuredYoutubeUrl = "https://youtu.be/MvGAIiBKwHc?si=nAgznHGT2XPI1GLc";
 
 function processInstagramEmbeds() {
     const instagram = (window as Window & {
@@ -34,7 +34,7 @@ export function FeaturedSection() {
                     <div className={styles.videoContent}>
                         <div className={styles.videoFrame}>
                             <iframe
-                                src="https://www.youtube.com/embed/2ypUTkBaSU8?si=rd5YUfgzvfmribF8"
+                                src="https://www.youtube.com/embed/MvGAIiBKwHc?si=nAgznHGT2XPI1GLc"
                                 title="YouTube video player"
                                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                                 referrerPolicy="strict-origin-when-cross-origin"
@@ -49,7 +49,7 @@ export function FeaturedSection() {
 
                             <a
                                 className={styles.youtubeButton}
-                                href={youtubeChannelUrl}
+                                href={featuredYoutubeUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >

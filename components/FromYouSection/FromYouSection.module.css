@@ -229,6 +229,7 @@
   padding: 24px;
   background: rgba(91, 52, 46, 0.45);
   backdrop-filter: blur(2px);
+  overscroll-behavior: contain;
 }
 
 .lightbox {

@@ -127,6 +127,7 @@
   padding: 24px;
   background: rgba(91, 52, 46, 0.45);
   backdrop-filter: blur(2px);
+  overscroll-behavior: contain;
 }
 
 .modal {
@@ -134,11 +135,36 @@
   width: min(100%, 560px);
   max-height: min(80vh, 720px);
   overflow-y: auto;
+  overscroll-behavior: contain;
   padding: 32px 30px;
   border: 2px solid rgba(255, 186, 211, 0.96);
   border-radius: 18px;
   background: linear-gradient(135deg, #fffcf1 0%, #fff1f7 100%);
   box-shadow: var(--shadow-lg);
+  scrollbar-width: thin;
+  scrollbar-color: #ff75b5 transparent;
+}
+
+.modal::-webkit-scrollbar {
+  width: 10px;
+}
+
+.modal::-webkit-scrollbar-track {
+  margin-block: 12px;
+  background: transparent;
+  border-radius: 999px;
+}
+
+.modal::-webkit-scrollbar-thumb {
+  min-height: 36px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background: #ff75b5;
+  background-clip: padding-box;
+}
+
+.modal::-webkit-scrollbar-corner {
+  background: transparent;
 }
 
 .modalClose {
